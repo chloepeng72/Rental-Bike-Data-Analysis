@@ -1,4 +1,4 @@
-# Bike Rental Availability & Nearby Bike Shops – Full Stack Data Warehouse
+# Bike Rental Availability & Nearby Bike Shops, Full Stack Data Warehouse
 
 Term project for CS 689 Designing and Implementing Data Warehouse Boston University (Fall 2023)
 
